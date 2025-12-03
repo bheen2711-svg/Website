@@ -1,0 +1,97 @@
+body{
+    margin:0px;
+    width:fit-content;
+    color:white;
+    background: url(WhatsApp\ Video\ 2025-11-21\ at\ 8.47.26\ PM.mp4);
+    background-image: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    display:flex;
+    flex-wrap: wrap ;
+}
+.logo img{
+    height: 150px;
+    width: 100px; 
+     border-radius: 300px;   
+    
+}
+
+.logo{
+    display: flex;
+    align-items: center;
+    color:white;
+}
+
+.list{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding:20px;
+    gap:20px;
+    
+}
+.navi{
+    display: flex;
+    justify-content: space-between;
+    background-color:black;
+    align-items: center;
+    padding-right:30px;
+    width:98% ;
+    font-size:30px;
+}
+
+dt{
+    display: flex;
+    justify-content: space-between;
+    gap: 10px;
+
+    
+}
+nav{
+height: 10%;
+width: 100%;
+}
+.bg video{
+    width:1500px;
+    height:1001PX;
+    margin-top:-109px;
+}
+body{
+   
+    background-size: cover;
+    text-align: center;    
+}
+.side1 img{
+    flex-wrap: wrap;
+    height:400px;
+    margin-top:-70px;
+    justify-content: left;
+    box-shadow:10px 20px 30px black;
+}
+.side2 img{
+    flex-wrap: wrap;
+    height:400px;
+    margin-top:-70px;
+    justify-content: left;
+    box-shadow:10px 20px 30px black;
+}
+.side3 img{
+    flex-wrap: wrap;
+    height:400px;
+    margin-top:-70px;
+    justify-content: left;
+    box-shadow:10px 20px 30px black;
+}
+.side1{
+    color: black;
+}
+.side2{
+    color: black;
+}
+.side3{
+    color: black;
+}
+.allside{
+    display:flex;
+    gap: 300px;
+}
